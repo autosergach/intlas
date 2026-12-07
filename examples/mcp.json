@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "intlas": {
+      "command": "node",
+      "args": ["/absolute/path/to/intlas/dist/cli.js", "mcp"]
+    }
+  }
+}
