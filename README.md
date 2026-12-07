@@ -6,6 +6,8 @@
 
 Ask your agent to map the project once. For each task, Intlas can return the relevant rule, its source, the first file to open and a way to check the change. If the map lacks evidence, the response shows the gap.
 
+![Code, docs and tests feed the Intlas project map. In this example, a payment retry must not charge twice. The agent gets the source in docs/billing.md, the implementation in src/charge.ts and the check in charge.test.ts.](docs/assets/intlas-project-map.webp)
+
 Intlas indexes methods and call sites from source. Your agent records project rules and proposes corrections. You can review those corrections in the same MCP client. This first release is experimental.
 
 ## Quick start
