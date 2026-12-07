@@ -1,5 +1,5 @@
 {
-  "name": "intlas",
+  "name": "@autosergach/intlas",
   "version": "0.1.0",
   "private": false,
   "description": "Local MCP server for project rules, source references and verification steps",

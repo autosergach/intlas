@@ -6,7 +6,17 @@ Intlas indexes JavaScript and TypeScript methods directly from source. Your conn
 
 ## Quick start
 
-Install Node.js 22.18 or newer. Clone Intlas once and build it:
+Install Node.js 22.18 or newer. To register Intlas with Codex, run this once:
+
+```sh
+codex mcp add intlas -- npx -y @autosergach/intlas@0.1.0 mcp
+```
+
+In another stdio MCP client, set the command to `npx` and the arguments to `["-y", "@autosergach/intlas@0.1.0", "mcp"]`.
+
+### Run from source
+
+To use a local checkout, clone Intlas and build it:
 
 ```sh
 git clone https://github.com/autosergach/intlas.git
