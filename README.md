@@ -1,8 +1,12 @@
 # Intlas
 
-Intlas is an experimental local MCP server for coding agents. It keeps a project map with rules, source locations and verification steps. Ask your agent what it should preserve before changing a feature, where that expectation comes from and how to check it.
+[![Tests on main](https://github.com/autosergach/intlas/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/autosergach/intlas/actions/workflows/ci.yml) · [npm package](https://www.npmjs.com/package/@autosergach/intlas) · [MIT license](https://github.com/autosergach/intlas/blob/main/LICENSE)
 
-Intlas indexes JavaScript and TypeScript methods directly from source. Your connected agent builds the semantic map and proposes corrections. You can review those corrections in the same MCP client.
+**A local MCP server that helps coding agents answer one question before editing JavaScript or TypeScript: what behavior should this change preserve?**
+
+Ask your agent to map the project once. For each task, Intlas can return the relevant rule, its source, the first file to open and a way to check the change. If the map lacks evidence, the response shows the gap.
+
+Intlas indexes methods and call sites from source. Your agent records project rules and proposes corrections. You can review those corrections in the same MCP client. This first release is experimental.
 
 ## Quick start
 
